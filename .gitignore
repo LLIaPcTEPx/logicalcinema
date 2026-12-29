@@ -1,0 +1,11 @@
+.scratch/
+shots/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.idb
+build/
+tests_core
+tests_app
